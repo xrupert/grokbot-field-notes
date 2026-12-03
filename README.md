@@ -2,6 +2,21 @@
 
 # Grok Bot Field Notes
 
+[![Stars](https://img.shields.io/github/stars/unicodef1wn/grokbot-field-notes?style=flat)](https://github.com/unicodef1wn/grokbot-field-notes/stargazers)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Download the PDF](https://img.shields.io/badge/PDF-download-black.svg)](https://github.com/unicodef1wn/grokbot-field-notes/releases/latest/download/grok-bot-guide-by-spacex-engineers.pdf)
+
+## This fork
+
+This is the xrupert fork of [unicodef1wn/grokbot-field-notes](https://github.com/unicodef1wn/grokbot-field-notes). It is a selective, reviewable adoption of upstream commit `02780c04ef5f412b28573bce6f82afd15d195d1f`, not a fast-forward of that commit (a fast-forward would import `ports/`).
+
+Adopted from that commit:
+
+- `guide/grok-bot-marketing-guide.pdf` (inert reference; do not load it into any bot, and do not execute anything in this repo)
+- this README, with the deviations recorded below
+
+Not adopted from that commit: `ports/` (including `ports/cursor/build.py` and the `.mdc` rule files), the upstream pull-request template (it includes a "safe to auto-merge on green" policy that conflicts with our approval rules), installers or executables, and any fetch from live `main`. Existing `AGENTS.md` and `ANTIPATTERNS.md` are the already-approved copies and must stay unchanged. Do not overwrite them from a URL, and never fetch `AGENTS.md` or any other file from the upstream live `main` branch. Do not run `ports/cursor/build.py` or any script from this repo.
+
 Three engineers from the xAI Grok Bot team built and launched a product from an empty repo in 72 hours, live on stream, using their own agent platform: [Roshan Sadanani](https://www.linkedin.com/in/roshansadanani) (product), [Lauren Tan](https://www.linkedin.com/in/laurenelizabethtan) (engineering, author of PStack), and [Matt Palmer](https://www.linkedin.com/in/matt-palmer) (developer experience). This repo is what I pulled out of those three days: a designed guide, rules you can drop into your own agents, nine role playbooks, a catalogue of bot roles, and a log of everything that broke.
 
 ## What's here
@@ -13,7 +28,7 @@ Three engineers from the xAI Grok Bot team built and launched a product from an 
 | `agents/` | The longer references `AGENTS.md` points at: verification, orchestration, skills and routines, prompts. |
 | `roster/` | Sixty-nine agent roles, one file each. What the role owns, what it doesn't, where it gets its facts, what needs approval, and a description you can paste. |
 | `playbooks/` | Nine role workshops: engineering, PM, founders, sales engineering, sales, SDR, support, post-sales, marketing. Each has the team of bots, the workflow as it ran, the prompts, the routines and the numbers. |
-| `guide/` | [*Grok Bot Guide by SpaceX Engineers*](guide/grok-bot-guide-by-spacex-engineers.pdf), a 24-page PDF that tells the three days as a story: mental model, software factory, case study, failure log, economics. |
+| `guide/` | Two PDFs. [*Grok Bot Guide by SpaceX Engineers*](guide/grok-bot-guide-by-spacex-engineers.pdf), 24 pages that tell the three days as a story: mental model, software factory, case study, failure log, economics. [*Grok Bot Marketing Guide*](guide/grok-bot-marketing-guide.pdf), 14 pages for marketers: one campaign across six bots, RevOps tools instead of rules, growth on launch day, distribution, ready-made prompts. |
 | `reference/` | Two short files: `ECONOMICS.md`, every cost and metric quoted with the rule it supports; `PRODUCT.md`, the parts of Grok Bot that change how you design a bot: memory, what transfers on duplicate and share, isolation, permissions. |
 | `notes/` | Structured notes, one per day. Product facts, workflows, prompts, failures, numbers, who was who. Everything else was built from these. |
 
@@ -29,6 +44,7 @@ Three engineers from the xAI Grok Bot team built and launched a product from an 
 - You want to know what it costs and where the tokens go: `reference/ECONOMICS.md`.
 - You are deciding what goes in memory versus the description: `reference/PRODUCT.md`.
 - You want the whole story: [the PDF guide](guide/grok-bot-guide-by-spacex-engineers.pdf).
+- You do marketing: [the Marketing Guide](guide/grok-bot-marketing-guide.pdf).
 - You want to check a claim: `notes/`.
 
 ## In one paragraph
