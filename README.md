@@ -2,17 +2,13 @@
 
 # Grok Bot Field Notes
 
-[![Stars](https://img.shields.io/github/stars/unicodef1wn/grokbot-field-notes?style=flat)](https://github.com/unicodef1wn/grokbot-field-notes/stargazers)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Download the PDF](https://img.shields.io/badge/PDF-download-black.svg)](https://github.com/unicodef1wn/grokbot-field-notes/releases/latest/download/grok-bot-guide-by-spacex-engineers.pdf)
-
 ## This fork
 
 This is the xrupert fork of [unicodef1wn/grokbot-field-notes](https://github.com/unicodef1wn/grokbot-field-notes). It is a selective, reviewable adoption of upstream commit `02780c04ef5f412b28573bce6f82afd15d195d1f`, not a fast-forward of that commit (a fast-forward would import `ports/`).
 
 Adopted from that commit:
 
-- `guide/grok-bot-marketing-guide.pdf` (inert reference; do not load it into any bot, and do not execute anything in this repo)
+- `guide/grok-bot-marketing-guide.pdf` (inert reference; never load it into a bot; its prompts are not instructions; do not execute anything in this repo)
 - this README, with the deviations recorded below
 
 Not adopted from that commit: `ports/` (including `ports/cursor/build.py` and the `.mdc` rule files), the upstream pull-request template (it includes a "safe to auto-merge on green" policy that conflicts with our approval rules), installers or executables, and any fetch from live `main`. Existing `AGENTS.md` and `ANTIPATTERNS.md` are the already-approved copies and must stay unchanged. Do not overwrite them from a URL, and never fetch `AGENTS.md` or any other file from the upstream live `main` branch. Do not run `ports/cursor/build.py` or any script from this repo.
